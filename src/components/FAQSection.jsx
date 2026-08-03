@@ -9,11 +9,11 @@ export default function FAQSection() {
   return (
     <Reveal as="div" id="faq" className="section two-col faq-layout">
       <div>
-        <h2>Preguntas frecuentes</h2>
-        <p className="body-text">Todo lo que necesitás saber para empezar a invertir en Malbec.</p>
+        <h2 className="center">Preguntas frecuentes</h2>
+        <p className="body-text center">Todo lo que necesitás saber para empezar a invertir en Malbec.</p>
         <div className="contact-card">
-          <div className="contact-title">¿Tenés una pregunta?</div>
-          <div className="contact-sub">Escribinos y te respondemos a la brevedad.</div>
+          <div className="contact-title center">¿Tenés una pregunta?</div>
+          <div className="contact-sub center">Escribinos y te respondemos a la brevedad.</div>
           <div className="contact-row">
             <input type="text" placeholder="Nombre" />
             <input type="email" placeholder="Email" />

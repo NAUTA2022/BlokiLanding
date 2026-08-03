@@ -13,9 +13,9 @@ export default function ProyectosDestacados() {
   return (
     <section id="proyectos" className="section wide">
       <div className="proyectos-head">
-        <div>
+        <div className="center-col">
           <h2>Proyectos destacados</h2>
-          <p className="lead" style={{ marginBottom: 0 }}>Seleccionados por el equipo según demanda y liquidez.</p>
+          <p className="lead centered-p" style={{ marginBottom: 0 }}>Seleccionados por el equipo según demanda y liquidez.</p>
         </div>
         <div className="proyectos-nav">
           <button className="proyectos-arrow" aria-label="Anterior" onClick={() => scroll(-1)}><LuChevronLeft size={18} /></button>

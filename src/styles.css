@@ -373,8 +373,8 @@ h3 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
 
 /* ---------- problema ---------- */
 .problem-visual {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 8px;
-  border-top: 1px solid var(--hairline);
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 56px;
+  border-top: 1px solid var(--hairline); max-width: 900px; margin-left: auto; margin-right: auto;
 }
 @media (max-width: 768px) { .problem-visual { grid-template-columns: 1fr; } }
 .problem-stat {
@@ -468,9 +468,9 @@ h3 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
 .trust-highlight .body-text { font-size: 15px; max-width: 640px; margin: 0 auto; }
 
 /* ---------- proyectos destacados ---------- */
-.proyectos-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 44px; flex-wrap: wrap; }
+.proyectos-head { position: relative; margin-bottom: 44px; }
 .proyectos-head h2 { margin-bottom: 10px; }
-.proyectos-nav { display: flex; gap: 10px; flex-shrink: 0; }
+.proyectos-nav { position: absolute; top: 4px; right: 0; display: flex; gap: 10px; flex-shrink: 0; }
 .proyectos-arrow {
   width: 42px; height: 42px; border-radius: 8px; background: transparent;
   border: 1px solid var(--accent-border); color: var(--accent); cursor: pointer;
