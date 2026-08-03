@@ -26,7 +26,7 @@ export default function Navbar() {
             onClick={() => { setOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
             aria-label="Volver al inicio"
           >
-            <span className="navbar-logo-text">Malbec Capital</span>
+            <img className="navbar-logo-img" src="/assets/brand/logo-dark-bg.png" alt="Malbec Capital" />
           </button>
           <div className="navbar-links" data-nav-desktop>
             {LINKS.map(([href, label]) => (

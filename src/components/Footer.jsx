@@ -5,12 +5,12 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-grid">
         <div>
-          <div className="footer-logo">Malbec Capital</div>
+          <img className="footer-logo-img" src="/assets/brand/logo-dark-bg.png" alt="Malbec Capital" />
           <div className="footer-tagline">Capital inteligente para proyectos reales.</div>
           <a href="mailto:hola@malbec.capital" className="footer-email">hola@malbec.capital</a>
           <div className="footer-social">
-            <a className="social-icon" href="#" aria-label="Instagram"><LuInstagram size={16} color="#fff" /></a>
-            <a className="social-icon" href="#" aria-label="LinkedIn"><LuLinkedin size={16} color="#fff" /></a>
+            <a className="social-icon" href="#" aria-label="Instagram"><LuInstagram size={16} /></a>
+            <a className="social-icon" href="#" aria-label="LinkedIn"><LuLinkedin size={16} /></a>
           </div>
         </div>
         <div>

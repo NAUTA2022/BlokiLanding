@@ -26,10 +26,6 @@ export default function Hero() {
       <DotField variant="light" />
       <div ref={glowRef} className="hero-glow" />
 
-      <div className="hero-mobile-photo">
-        <img src="/assets/hero-mobile-buildings.jpg" alt="" />
-      </div>
-
       <div className="hero-copy">
         <div className="pill">
           <span className="dot dot-pulse" />
@@ -46,7 +42,7 @@ export default function Hero() {
 
       <div className="hero-visual">
         <div className="hero-shot">
-          <img src="/assets/malbec-dashboard.svg" alt="Dashboard de Inversiones Malbec" />
+          <img src="/assets/malbec-dashboard-dark.svg" alt="Dashboard de Inversiones Malbec" />
         </div>
 
         <div className="float-card float-card-a" data-hero-float>

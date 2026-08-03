@@ -1,20 +1,26 @@
+import { LuShieldCheck, LuLayers, LuScale, LuUsers } from 'react-icons/lu';
+
 export default function PorQueMalbec() {
   const reasons = [
     {
       title: 'Experiencia verificada',
       desc: 'Walter cofundó y vendió el primer exchange cripto regulado de Panamá (115K usuarios, 50K+ tarjetas Visa/Mastercard). Tobías es abogado especializado en compliance internacional.',
+      Icon: LuShieldCheck,
     },
     {
       title: 'Multi-rubro curado',
       desc: 'No somos un exchange genérico ni una plataforma self-service. Evaluamos cada proyecto, estructuramos legalmente y lo colocamos en el marketplace.',
+      Icon: LuLayers,
     },
     {
       title: 'Respaldo legal real',
       desc: 'Fideicomisos, regulación CNV, marcos legales en Argentina, México, Perú. Trazabilidad completa. No es especulación; es inversión.',
+      Icon: LuScale,
     },
     {
       title: 'Acceso democrático',
       desc: 'Tickets desde USD 1.000. Sin necesidad de ser experto en ningún rubro. Malbec gestiona todo por vos.',
+      Icon: LuUsers,
     },
   ];
 
@@ -26,11 +32,11 @@ export default function PorQueMalbec() {
       </div>
 
       <div className="reasons-grid">
-        {reasons.map((reason, i) => (
+        {reasons.map(({ title, desc, Icon }, i) => (
           <div key={i} className="reason-card">
-            <div className="reason-icon" />
-            <h3>{reason.title}</h3>
-            <p className="body-text">{reason.desc}</p>
+            <div className="reason-icon"><Icon size={20} /></div>
+            <h3>{title}</h3>
+            <p className="body-text">{desc}</p>
           </div>
         ))}
       </div>

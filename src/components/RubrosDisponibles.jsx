@@ -1,24 +1,26 @@
+import { LuBuilding2, LuStore, LuWheat, LuSparkles } from 'react-icons/lu';
+
 export default function RubrosDisponibles() {
   const rubros = [
     {
       title: 'Real Estate',
       desc: 'Desarrollos residenciales, comerciales y mixtos con plazos definidos y retornos proyectados.',
-      icon: '🏢',
+      Icon: LuBuilding2,
     },
     {
       title: 'Franquicias',
       desc: 'Acceso a redes de franquicia consolidadas con flujo de caja recurrente y modelos probados.',
-      icon: '🏪',
+      Icon: LuStore,
     },
     {
       title: 'Agroindustria',
       desc: 'Proyectos agrícolas, ganaderos y de valor agregado con ciclos productivos claros.',
-      icon: '🌾',
+      Icon: LuWheat,
     },
     {
       title: 'Más rubros (próximamente)',
       desc: 'Energía renovable, logística, manufactura. Trabajamos en expandir el universo de inversión.',
-      icon: '⚡',
+      Icon: LuSparkles,
     },
   ];
 
@@ -30,11 +32,11 @@ export default function RubrosDisponibles() {
       </div>
 
       <div className="rubros-grid">
-        {rubros.map((rubro, i) => (
+        {rubros.map(({ title, desc, Icon }, i) => (
           <div key={i} className="rubro-card">
-            <div className="rubro-icon">{rubro.icon}</div>
-            <h3>{rubro.title}</h3>
-            <p className="body-text">{rubro.desc}</p>
+            <div className="rubro-icon"><Icon size={22} /></div>
+            <h3>{title}</h3>
+            <p className="body-text">{desc}</p>
           </div>
         ))}
       </div>

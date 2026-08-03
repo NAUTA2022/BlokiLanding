@@ -1,0 +1,105 @@
+<svg width="1024" height="640" viewBox="0 0 1024 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A1226"/>
+      <stop offset="1" stop-color="#050810"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E9D3A3"/>
+      <stop offset="1" stop-color="#D9B981"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.05" r="0.6">
+      <stop offset="0" stop-color="#D9B981" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D9B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="640" rx="18" fill="url(#bg)"/>
+  <rect width="1024" height="640" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1023" height="639" rx="17.5" stroke="#D9B981" stroke-opacity="0.18"/>
+
+  <!-- Header -->
+  <line x1="40" y1="86" x2="984" y2="86" stroke="#D9B981" stroke-opacity="0.14"/>
+  <text x="40" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#F3EFE8" letter-spacing="2">MALBEC</text>
+  <text x="150" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#D9B981" letter-spacing="2">CAPITAL</text>
+  <text x="40" y="72" font-family="Arial, sans-serif" font-size="12" fill="#9CA3B8" letter-spacing="1">MI PORTAFOLIO DE INVERSIONES</text>
+  <rect x="864" y="34" width="120" height="30" rx="6" fill="none" stroke="#D9B981" stroke-opacity="0.4"/>
+  <text x="924" y="53" font-family="Georgia, serif" font-size="12" fill="#D9B981" text-anchor="middle">Trazabilidad 100%</text>
+
+  <!-- Project cards -->
+  <g>
+    <rect x="40" y="116" width="290" height="204" rx="12" fill="#0E1730" stroke="#D9B981" stroke-opacity="0.16"/>
+    <text x="62" y="150" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#F3EFE8">Desarrollo Inmobiliario</text>
+    <text x="62" y="170" font-family="Arial, sans-serif" font-size="12" fill="#9CA3B8">Real Estate · CABA, Palermo</text>
+
+    <rect x="62" y="190" width="246" height="6" rx="3" fill="#1B2740"/>
+    <rect x="62" y="190" width="172" height="6" rx="3" fill="url(#gold)"/>
+    <text x="62" y="216" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Progreso del proyecto: 70%</text>
+
+    <line x1="62" y1="234" x2="308" y2="234" stroke="#1B2740"/>
+    <text x="62" y="260" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Capital colocado</text>
+    <text x="62" y="282" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#F3EFE8">USD 5.000</text>
+    <text x="196" y="260" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Retorno proyectado</text>
+    <text x="196" y="282" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#D9B981">USD 6.250</text>
+    <text x="62" y="308" font-family="Arial, sans-serif" font-size="10" fill="#647089">Fideicomiso Nº MC-2026-014 · Regulado CNV</text>
+  </g>
+
+  <g>
+    <rect x="367" y="116" width="290" height="204" rx="12" fill="#0E1730" stroke="#D9B981" stroke-opacity="0.16"/>
+    <text x="389" y="150" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#F3EFE8">Red de Franquicias</text>
+    <text x="389" y="170" font-family="Arial, sans-serif" font-size="12" fill="#9CA3B8">Franquicia · Gastronómica, LATAM</text>
+
+    <rect x="389" y="190" width="246" height="6" rx="3" fill="#1B2740"/>
+    <rect x="389" y="190" width="111" height="6" rx="3" fill="url(#gold)"/>
+    <text x="389" y="216" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Progreso del proyecto: 45%</text>
+
+    <line x1="389" y1="234" x2="635" y2="234" stroke="#1B2740"/>
+    <text x="389" y="260" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Capital colocado</text>
+    <text x="389" y="282" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#F3EFE8">USD 3.000</text>
+    <text x="523" y="260" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Retorno proyectado</text>
+    <text x="523" y="282" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#D9B981">USD 4.050</text>
+    <text x="389" y="308" font-family="Arial, sans-serif" font-size="10" fill="#647089">Fideicomiso Nº MC-2026-021 · Regulado CNV</text>
+  </g>
+
+  <g>
+    <rect x="694" y="116" width="290" height="204" rx="12" fill="#0E1730" stroke="#D9B981" stroke-opacity="0.16"/>
+    <text x="716" y="150" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#F3EFE8">Agroindustria</text>
+    <text x="716" y="170" font-family="Arial, sans-serif" font-size="12" fill="#9CA3B8">Agro · Córdoba</text>
+
+    <rect x="716" y="190" width="246" height="6" rx="3" fill="#1B2740"/>
+    <rect x="716" y="190" width="62" height="6" rx="3" fill="url(#gold)"/>
+    <text x="716" y="216" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Progreso del proyecto: 25%</text>
+
+    <line x1="716" y1="234" x2="962" y2="234" stroke="#1B2740"/>
+    <text x="716" y="260" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Capital colocado</text>
+    <text x="716" y="282" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#F3EFE8">USD 2.000</text>
+    <text x="850" y="260" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8">Retorno proyectado</text>
+    <text x="850" y="282" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#D9B981">USD 2.800</text>
+    <text x="716" y="308" font-family="Arial, sans-serif" font-size="10" fill="#647089">Fideicomiso Nº MC-2026-033 · Regulado CNV</text>
+  </g>
+
+  <!-- Bottom summary -->
+  <g>
+    <rect x="40" y="352" width="290" height="130" rx="12" fill="#0E1730" stroke="#D9B981" stroke-opacity="0.14"/>
+    <text x="62" y="382" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8" letter-spacing="1">CAPITAL INVERTIDO</text>
+    <text x="62" y="418" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#D9B981">USD 10.000</text>
+    <text x="62" y="444" font-family="Arial, sans-serif" font-size="11" fill="#647089">En 3 proyectos curados</text>
+    <text x="62" y="464" font-family="Arial, sans-serif" font-size="11" fill="#F3EFE8" font-weight="600">Portafolio diversificado</text>
+  </g>
+
+  <g>
+    <rect x="367" y="352" width="290" height="130" rx="12" fill="#0E1730" stroke="#D9B981" stroke-opacity="0.14"/>
+    <text x="389" y="382" font-family="Arial, sans-serif" font-size="11" fill="#9CA3B8" letter-spacing="1">RETORNO PROYECTADO</text>
+    <text x="389" y="418" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#D9B981">USD 13.100</text>
+    <text x="389" y="444" font-family="Arial, sans-serif" font-size="11" fill="#647089">Sin gestionar nada vos</text>
+    <text x="389" y="464" font-family="Arial, sans-serif" font-size="11" fill="#F3EFE8" font-weight="600">Estimación no garantizada</text>
+  </g>
+
+  <g>
+    <rect x="694" y="352" width="290" height="130" rx="12" fill="#122246"/>
+    <text x="716" y="382" font-family="Arial, sans-serif" font-size="11" fill="#B9C2D8" letter-spacing="1">PRÓXIMO RETORNO</text>
+    <text x="716" y="418" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#D9B981">USD 1.250</text>
+    <text x="716" y="444" font-family="Arial, sans-serif" font-size="11" fill="#8E9CBA">Estimado en 30 días</text>
+    <text x="716" y="464" font-family="Arial, sans-serif" font-size="11" fill="#F3EFE8" font-weight="600">Real estate · CABA</text>
+  </g>
+</svg>
