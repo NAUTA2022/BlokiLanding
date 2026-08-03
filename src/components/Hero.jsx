@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import DotField from './DotField.jsx';
 
 const HERO_SLIDES = [
   { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicia', location: 'Buenos Aires', progress: '70% completado' },
@@ -25,21 +24,14 @@ export default function Hero() {
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
     glowRef.current.style.transform = `translate(${x}px, ${y}px)`;
-    heroRef.current.style.setProperty('--mx', `${x}px`);
-    heroRef.current.style.setProperty('--my', `${y}px`);
   }
 
-  function onMouseLeave() {
-    if (!heroRef.current) return;
-    heroRef.current.style.setProperty('--mx', '-9999px');
-    heroRef.current.style.setProperty('--my', '-9999px');
-  }
+  function onMouseLeave() {}
 
   const active = HERO_SLIDES[slide];
 
   return (
     <div ref={heroRef} className="hero" data-hero-grid onMouseMove={onMouseMove} onMouseLeave={onMouseLeave}>
-      <DotField variant="light" />
       <div ref={glowRef} className="hero-glow" />
 
       <div className="hero-copy">

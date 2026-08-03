@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import GlobalDotField from './components/GlobalDotField.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import TrustStrip from './components/TrustStrip.jsx';
@@ -20,6 +21,7 @@ export default function App() {
 
   return (
     <div className="page">
+      <GlobalDotField />
       <Navbar />
       <Hero />
       <TrustStrip />
