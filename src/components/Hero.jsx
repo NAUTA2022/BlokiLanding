@@ -32,6 +32,7 @@ export default function Hero() {
 
   return (
     <div ref={heroRef} className="hero" data-hero-grid onMouseMove={onMouseMove} onMouseLeave={onMouseLeave}>
+      <div className="dot-field dot-field-light" aria-hidden="true" />
       <div ref={glowRef} className="hero-glow" />
 
       <div className="hero-copy">
