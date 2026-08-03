@@ -42,7 +42,8 @@ export default function Hero() {
 
       <div className="hero-visual">
         <div className="hero-shot">
-          <img src="/assets/malbec-dashboard-dark.svg" alt="Dashboard de Inversiones Malbec" />
+          <img src="/assets/hero-buildings.jpg" alt="Desarrollo inmobiliario tokenizado por Malbec Capital" />
+          <div className="hero-shot-overlay" />
         </div>
 
         <div className="float-card float-card-a" data-hero-float>
