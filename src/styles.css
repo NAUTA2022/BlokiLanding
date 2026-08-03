@@ -156,7 +156,7 @@ button { font-family: inherit; }
 }
 .pill-dark { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .8); }
 
-.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--orange); flex-shrink: 0; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
 .dot-pulse { animation: dotPulse 1.6s ease-in-out infinite; }
 
 .accent { color: var(--orange); }
@@ -273,7 +273,7 @@ h3 { font-size: 26px; font-weight: 700; margin: 0 0 16px; }
 .hero-glow {
   position: absolute; left: -260px; top: -260px; width: 520px; height: 520px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 90, 0, .10), transparent 70%);
+  background: radial-gradient(circle, rgba(18, 34, 70, .15), transparent 70%);
   pointer-events: none;
   transition: transform .18s ease;
   animation: glowPulse 6s ease-in-out infinite;

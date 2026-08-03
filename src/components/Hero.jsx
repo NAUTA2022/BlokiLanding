@@ -46,23 +46,23 @@ export default function Hero() {
 
       <div className="hero-visual">
         <div className="hero-shot">
-          <img src="/assets/bloki-dashboard-real.png" alt="Plataforma Bloki" />
+          <img src="/assets/malbec-dashboard.svg" alt="Dashboard de Inversiones Malbec" />
         </div>
 
         <div className="float-card float-card-a" data-hero-float>
-          <div className="float-title">Nueva consulta</div>
-          <div className="float-sub">María González · Apto. Palermo</div>
-          <div className="float-accent">IA respondió automáticamente</div>
+          <div className="float-title">Proyecto en ejecución</div>
+          <div className="float-sub">Real estate · CABA</div>
+          <div className="float-accent">70% completado</div>
         </div>
 
         <div className="float-card float-card-b" data-hero-float>
-          <div className="float-sub">Agenda · 14:00</div>
-          <div className="float-accent">Visita confirmada</div>
+          <div className="float-sub">Retorno confirmado · USD 1.250</div>
+          <div className="float-accent">En 30 días</div>
         </div>
 
         <div className="float-card float-card-c" data-hero-float>
-          <div className="float-title">Nuevo contrato generado</div>
-          <div className="float-sub">PDF listo para firma</div>
+          <div className="float-title">Portafolio diversificado</div>
+          <div className="float-sub">3 rubros, trazabilidad 100%</div>
         </div>
       </div>
     </div>
