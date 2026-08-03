@@ -6,6 +6,7 @@ import Problema from './components/Problema.jsx';
 import ComoFunciona from './components/ComoFunciona.jsx';
 import PorQueMalbec from './components/PorQueMalbec.jsx';
 import RubrosDisponibles from './components/RubrosDisponibles.jsx';
+import ProyectosDestacados from './components/ProyectosDestacados.jsx';
 import Confianza from './components/Confianza.jsx';
 import Testimonio from './components/Testimonio.jsx';
 import FAQSection from './components/FAQSection.jsx';
@@ -26,6 +27,7 @@ export default function App() {
       <ComoFunciona />
       <PorQueMalbec />
       <RubrosDisponibles />
+      <ProyectosDestacados />
       <Confianza />
       <Testimonio />
       <FAQSection />

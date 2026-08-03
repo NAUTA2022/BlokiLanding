@@ -203,7 +203,7 @@ h3 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
 .section { max-width: 1280px; margin: 0 auto; padding: 120px 40px; position: relative; }
 .section.narrow { max-width: 1000px; }
 .section.wide { max-width: 1360px; }
-.section-tinted { background: var(--surface-2); }
+.section-tinted { background: transparent; border-top: 1px solid var(--hairline); }
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
 .clearfix { clear: both; }
 
@@ -332,7 +332,11 @@ h3 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
   box-shadow: 0 40px 90px rgba(0, 0, 0, .55), 0 0 0 1px var(--surface-border);
   overflow: hidden; background: var(--surface);
 }
-.hero-shot img { width: 100%; height: 100%; display: block; object-fit: cover; filter: saturate(1.05) contrast(1.05); }
+.hero-shot-slide {
+  position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover;
+  filter: saturate(1.05) contrast(1.05); opacity: 0; transition: opacity 1.2s ease;
+}
+.hero-shot-slide.is-active { opacity: 1; }
 .hero-shot-overlay {
   position: absolute; inset: 0;
   background:
@@ -340,6 +344,9 @@ h3 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
     linear-gradient(20deg, rgba(217, 185, 129, .18), transparent 55%);
   mix-blend-mode: normal;
 }
+.hero-shot-dots { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; z-index: 2; }
+.hero-shot-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, .35); transition: all .3s ease; }
+.hero-shot-dot.is-active { background: var(--accent); width: 18px; border-radius: 3px; }
 
 .float-card {
   position: absolute; background: rgba(11, 18, 32, .92); border: 1px solid var(--accent-border);
@@ -464,6 +471,48 @@ h3 { font-size: 22px; font-weight: 600; margin: 0 0 14px; }
 }
 .trust-highlight h3 { font-size: 22px; margin-bottom: 14px; }
 .trust-highlight .body-text { font-size: 15px; max-width: 640px; margin: 0 auto; }
+
+/* ---------- proyectos destacados ---------- */
+.proyectos-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 44px; flex-wrap: wrap; }
+.proyectos-head h2 { margin-bottom: 10px; }
+.proyectos-nav { display: flex; gap: 10px; flex-shrink: 0; }
+.proyectos-arrow {
+  width: 42px; height: 42px; border-radius: 8px; background: transparent;
+  border: 1px solid var(--accent-border); color: var(--accent); cursor: pointer;
+  display: flex; align-items: center; justify-content: center; transition: all .2s ease;
+}
+.proyectos-arrow:hover { border-color: var(--accent); background: rgba(217, 185, 129, .08); }
+
+.proyectos-track {
+  display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding-bottom: 8px; margin: 0 -40px; padding-left: 40px; padding-right: 40px;
+  scrollbar-width: none;
+}
+.proyectos-track::-webkit-scrollbar { display: none; }
+.proyecto-card {
+  scroll-snap-align: start; flex: 0 0 360px; background: var(--surface);
+  border: 1px solid var(--surface-border); border-radius: 16px; overflow: hidden;
+}
+.proyecto-img { position: relative; aspect-ratio: 1 / 1; overflow: hidden; }
+.proyecto-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.proyecto-tag {
+  position: absolute; top: 14px; left: 14px; background: rgba(5, 8, 16, .78);
+  backdrop-filter: blur(6px); border: 1px solid var(--accent-border); color: var(--accent);
+  font-family: var(--font-display); font-size: 11px; font-weight: 600; letter-spacing: .04em;
+  text-transform: uppercase; padding: 6px 12px; border-radius: 999px;
+}
+.proyecto-body { padding: 22px; }
+.proyecto-body h3 { font-size: 18px; margin: 0 0 14px; }
+.proyecto-stats { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+.proyecto-stats span { display: flex; align-items: center; gap: 8px; }
+.proyecto-stats strong { color: var(--accent); font-weight: 600; }
+.proyecto-cta { width: 100%; padding: 11px 14px; font-size: 13px; }
+
+@media (max-width: 900px) {
+  .proyectos-track { margin: 0 -24px; padding-left: 24px; padding-right: 24px; }
+  .proyectos-head { justify-content: center; text-align: center; }
+  .proyectos-nav { display: none; }
+}
 
 /* ---------- testimonial carousel ---------- */
 .testimonial-section { position: relative; padding: 120px 0; overflow: hidden; }

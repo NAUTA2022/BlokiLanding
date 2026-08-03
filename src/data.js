@@ -1,3 +1,21 @@
+export const proyectosDestacados = [
+  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real Estate', title: 'Torre Corporativa Palermo', location: 'CABA, Argentina', plazo: '24 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', title: 'Cultivo de Arándanos', location: 'Concordia, Entre Ríos', plazo: '18 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicias', title: 'Red de Clubes de Pádel', location: 'Buenos Aires, Argentina', plazo: '30 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real Estate', title: 'Edificio Oficinas Belgrano', location: 'CABA, Argentina', plazo: '20 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', title: 'Producción de Soja Certificada', location: 'Pergamino, Buenos Aires', plazo: '12 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicias', title: 'Cadena de Cafeterías', location: 'CABA, Argentina', plazo: '16 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real Estate', title: 'Complejo Residencial Núñez', location: 'CABA, Argentina', plazo: '30 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', title: 'Vivero de Cítricos', location: 'Tucumán, Argentina', plazo: '22 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicias', title: 'Franquicia de Gimnasios', location: 'Rosario, Santa Fe', plazo: '20 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real Estate', title: 'Torre Mixta Puerto Madero', location: 'CABA, Argentina', plazo: '36 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', title: 'Feedlot Ganadero', location: 'Córdoba, Argentina', plazo: '15 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicias', title: 'Local Gastronómico Franquiciado', location: 'Mendoza, Argentina', plazo: '18 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real Estate', title: 'Desarrollo Costa Nordelta', location: 'Buenos Aires, Argentina', plazo: '28 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', title: 'Cultivo de Nueces Pecán', location: 'Entre Ríos, Argentina', plazo: '26 meses', ticket: 'USD 1.000' },
+  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicias', title: 'Centro de Estética y Spa', location: 'Córdoba, Argentina', plazo: '14 meses', ticket: 'USD 1.000' },
+];
+
 export const testimonials = [
   { name: 'Roberto Martínez', role: 'Ahorrista', company: 'CABA', avatarSeed: 1, quote: 'Tenía dólares guardados sin hacer nada. Con Malbec invertí en un proyecto de real estate real. Los retornos llegan como prometido.' },
   { name: 'Agustina López', role: 'Inversora', company: 'Mendoza', avatarSeed: 5, quote: 'Siempre me dio miedo invertir en cosas que no entendía. Malbec elige por mí, lo respalda legalmente y veo todo en tiempo real.' },

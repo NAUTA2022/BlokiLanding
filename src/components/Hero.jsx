@@ -1,9 +1,23 @@
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import DotField from './DotField.jsx';
+
+const HERO_SLIDES = [
+  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicia', location: 'Buenos Aires', progress: '70% completado' },
+  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real estate', location: 'CABA', progress: '55% completado' },
+  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', location: 'Entre Ríos', progress: '40% completado' },
+];
 
 export default function Hero() {
   const heroRef = useRef(null);
   const glowRef = useRef(null);
+  const [slide, setSlide] = useState(0);
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setSlide((s) => (s + 1) % HERO_SLIDES.length);
+    }, 4500);
+    return () => clearInterval(id);
+  }, []);
 
   function onMouseMove(e) {
     if (!heroRef.current || !glowRef.current) return;
@@ -20,6 +34,8 @@ export default function Hero() {
     heroRef.current.style.setProperty('--mx', '-9999px');
     heroRef.current.style.setProperty('--my', '-9999px');
   }
+
+  const active = HERO_SLIDES[slide];
 
   return (
     <div ref={heroRef} className="hero" data-hero-grid onMouseMove={onMouseMove} onMouseLeave={onMouseLeave}>
@@ -42,14 +58,26 @@ export default function Hero() {
 
       <div className="hero-visual">
         <div className="hero-shot">
-          <img src="/assets/hero-buildings.jpg" alt="Desarrollo inmobiliario tokenizado por Malbec Capital" />
+          {HERO_SLIDES.map((s, i) => (
+            <img
+              key={s.img}
+              src={s.img}
+              alt={`Proyecto tokenizado por Malbec Capital · ${s.rubro}`}
+              className={`hero-shot-slide ${i === slide ? 'is-active' : ''}`}
+            />
+          ))}
           <div className="hero-shot-overlay" />
+          <div className="hero-shot-dots">
+            {HERO_SLIDES.map((s, i) => (
+              <span key={s.img} className={`hero-shot-dot ${i === slide ? 'is-active' : ''}`} />
+            ))}
+          </div>
         </div>
 
         <div className="float-card float-card-a" data-hero-float>
           <div className="float-title">Proyecto en ejecución</div>
-          <div className="float-sub">Real estate · CABA</div>
-          <div className="float-accent">70% completado</div>
+          <div className="float-sub">{active.rubro} · {active.location}</div>
+          <div className="float-accent">{active.progress}</div>
         </div>
 
         <div className="float-card float-card-b" data-hero-float>
