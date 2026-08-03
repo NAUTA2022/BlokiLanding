@@ -5,21 +5,21 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-grid">
         <div>
-          <div className="footer-logo">Bloki.</div>
-          <div className="footer-tagline">La plataforma IA para inmobiliarias.</div>
-          <a href="mailto:contact@bloki.cloud" className="footer-email">contact@bloki.cloud</a>
+          <div className="footer-logo">Malbec Capital</div>
+          <div className="footer-tagline">Capital inteligente para proyectos reales.</div>
+          <a href="mailto:hola@malbec.capital" className="footer-email">hola@malbec.capital</a>
           <div className="footer-social">
             <a className="social-icon" href="#" aria-label="Instagram"><LuInstagram size={16} color="#fff" /></a>
             <a className="social-icon" href="#" aria-label="LinkedIn"><LuLinkedin size={16} color="#fff" /></a>
           </div>
         </div>
         <div>
-          <div className="footer-heading">PRODUCTO</div>
+          <div className="footer-heading">PLATAFORMA</div>
           <div className="footer-links">
-            <a href="#soluciones">Servicio</a>
-            <a href="#soluciones">Cómo funciona</a>
-            <a href="#producto">Herramientas de IA</a>
-            <a href="#precios">Planes</a>
+            <a href="#como-funciona">Cómo funciona</a>
+            <a href="#rubros">Rubros</a>
+            <a href="#confianza">Seguridad</a>
+            <a href="#faq">FAQ</a>
           </div>
         </div>
         <div>
@@ -31,14 +31,14 @@ export default function Footer() {
           </div>
         </div>
         <div>
-          <div className="footer-heading">CONTACTO</div>
+          <div className="footer-heading">INVERSIÓN</div>
           <div className="footer-links">
-            <a href="mailto:contact@bloki.cloud">contact@bloki.cloud</a>
-            <a href="#">bloki.cloud</a>
+            <a href="mailto:hola@malbec.capital">hola@malbec.capital</a>
+            <a href="#">malbec.capital</a>
           </div>
         </div>
       </div>
-      <div className="footer-bottom">© 2026 Bloki. Todos los derechos reservados.</div>
+      <div className="footer-bottom">© 2026 Malbec Capital. Todos los derechos reservados.</div>
     </footer>
   );
 }

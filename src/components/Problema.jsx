@@ -2,13 +2,24 @@ import Reveal from './Reveal.jsx';
 
 export default function Problema() {
   return (
-    <Reveal as="div" id="producto" className="section two-col">
+    <Reveal as="div" id="problema" className="section two-col">
       <div>
-        <h2>Hoy las inmobiliarias trabajan con demasiadas herramientas.</h2>
-        <p className="body-text">Cada consulta llega por un canal distinto, los clientes se organizan en planillas y los seguimientos dependen de tareas manuales. La información queda dispersa entre WhatsApp, Drive y Excel — y ese desorden hace que se pierdan oportunidades de negocio.</p>
+        <h2>Los ahorristas argentinos están desprotegidos.</h2>
+        <p className="body-text">USD 220 mil millones en dólares fuera del sistema bancario (INDEC, 2026). Plazo fijo, dólar quieto. Pero la inflación y la devaluación erosionan ese capital todos los días. Los instrumentos reales (real estate, franquicias, emprendimientos) seguían siendo inaccesibles: tickets altos, intermediarios, sin trazabilidad, riesgo oculto. No había forma de proteger el capital en proyectos productivos reales sin ser experto en cada uno.</p>
       </div>
-      <div className="integrations-hub">
-        <img src="/assets/integrations-hub.png" alt="Bloki integra WhatsApp, Google Drive, Excel y Contactos" />
+      <div className="problem-visual">
+        <div className="problem-stat">
+          <div className="problem-stat-number">USD 220B</div>
+          <div className="problem-stat-label">Capital sin destino claro</div>
+        </div>
+        <div className="problem-stat">
+          <div className="problem-stat-number">0%</div>
+          <div className="problem-stat-label">Retorno real en plazo fijo</div>
+        </div>
+        <div className="problem-stat">
+          <div className="problem-stat-number">∞</div>
+          <div className="problem-stat-label">Riesgo de devaluación</div>
+        </div>
       </div>
     </Reveal>
   );

@@ -7,8 +7,8 @@ export default function Testimonio() {
   return (
     <div className="section-tinted testimonial-section">
       <Reveal className="testimonial-header">
-        <h2 className="center">Lo que dicen las inmobiliarias que ya usan Bloki.</h2>
-        <p className="body-text center">Más de 100 equipos comerciales centralizaron su operación con Bloki.</p>
+        <h2 className="center">Lo que dicen nuestros inversores</h2>
+        <p className="body-text center">Ahorristas que ya protegieron su capital en proyectos reales.</p>
       </Reveal>
       <div className="testimonial-track">
         <div className="testimonial-track-inner">

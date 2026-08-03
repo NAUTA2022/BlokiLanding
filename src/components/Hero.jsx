@@ -33,15 +33,15 @@ export default function Hero() {
       <div className="hero-copy">
         <div className="pill">
           <span className="dot dot-pulse" />
-          Inteligencia Artificial · CRM · Automatización · Gestión Inmobiliaria
+          Tokenización · Marketplace · Inversión Real
         </div>
-        <h1>El Sistema Operativo Inteligente para Inmobiliarias.</h1>
-        <p className="lead">Centralizá toda la operación de tu inmobiliaria en una sola plataforma: propiedades, clientes, conversaciones e Inteligencia Artificial, todo conectado para vender más y trabajar mejor.</p>
+        <h1>Capital inteligente para proyectos reales.</h1>
+        <p className="lead">Invertí en proyectos productivos (real estate, franquicias, agroindustria) sin tener que ser experto. Evaluación de Malbec, respaldo legal, tickets accesibles y retornos reales.</p>
         <div className="hero-ctas">
-          <button className="btn btn-primary btn-lg">Solicitar una Demo</button>
-          <button className="btn btn-secondary btn-lg">Ver la Plataforma</button>
+          <button className="btn btn-primary btn-lg">Conocé los proyectos</button>
+          <button className="btn btn-secondary btn-lg">Cómo funciona</button>
         </div>
-        <p className="fine-print">Sin instalación · Implementación rápida · Soporte especializado</p>
+        <p className="fine-print">Respaldo legal · Proyectos curados · Trazabilidad completa</p>
       </div>
 
       <div className="hero-visual">

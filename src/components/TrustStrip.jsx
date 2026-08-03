@@ -1,10 +1,10 @@
 import Reveal from './Reveal.jsx';
 
 const ITEMS = [
-  { num: '24/7', label: 'Atención Inteligente', accent: true },
-  { num: 'IA Especializada', label: 'Respuestas automáticas' },
-  { num: '1 Plataforma', label: 'Toda la operación centralizada' },
-  { num: 'Automatización', label: 'Menos tareas, más tiempo para vender' },
+  { num: 'USD 1.000+', label: 'Ticket mínimo accesible', accent: true },
+  { num: 'Regulado CNV', label: 'Respaldo legal verificado' },
+  { num: 'Multi-rubro', label: 'Real estate, franquicias, agroindustria' },
+  { num: 'Trazable 100%', label: 'Seguimiento en tiempo real' },
 ];
 
 export default function TrustStrip() {

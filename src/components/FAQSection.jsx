@@ -7,19 +7,19 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <Reveal as="div" id="recursos" className="section two-col faq-layout">
+    <Reveal as="div" id="faq" className="section two-col faq-layout">
       <div>
         <h2>Preguntas frecuentes</h2>
-        <p className="body-text">Todo lo que necesitás saber para empezar a usar Bloki en tu inmobiliaria.</p>
+        <p className="body-text">Todo lo que necesitás saber para empezar a invertir en Malbec.</p>
         <div className="contact-card">
-          <div className="contact-title">¿Tenés alguna consulta?</div>
-          <div className="contact-sub">Completá el formulario y te respondemos a la brevedad.</div>
+          <div className="contact-title">¿Tenés una pregunta?</div>
+          <div className="contact-sub">Escribinos y te respondemos a la brevedad.</div>
           <div className="contact-row">
             <input type="text" placeholder="Nombre" />
             <input type="email" placeholder="Email" />
           </div>
-          <textarea placeholder="¿En qué podemos ayudarte?" rows="3" />
-          <button className="btn btn-primary">Enviar mensaje</button>
+          <textarea placeholder="Tu pregunta" rows="3" />
+          <button className="btn btn-primary">Enviar</button>
         </div>
       </div>
       <div>

@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 
 const LINKS = [
-  ['#producto', 'Producto'],
-  ['#soluciones', 'Soluciones'],
-  ['#funcionalidades', 'Funcionalidades'],
-  ['#precios', 'Precios'],
-  ['#recursos', 'Recursos'],
+  ['#problema', 'Por qué'],
+  ['#como-funciona', 'Cómo funciona'],
+  ['#rubros', 'Rubros'],
+  ['#confianza', 'Confianza'],
+  ['#faq', 'FAQ'],
   ['#contacto', 'Contacto'],
 ];
 
@@ -26,7 +26,7 @@ export default function Navbar() {
             onClick={() => { setOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
             aria-label="Volver al inicio"
           >
-            <img src="/assets/logo-bloki.png" alt="Bloki" height="24" />
+            <span className="navbar-logo-text">Malbec Capital</span>
           </button>
           <div className="navbar-links" data-nav-desktop>
             {LINKS.map(([href, label]) => (
@@ -44,7 +44,7 @@ export default function Navbar() {
               <span className="hamburger-bar" />
               <span className="hamburger-bar" />
             </button>
-            <button className="btn btn-primary">Ingresar sesión</button>
+            <button className="btn btn-primary">Acceder</button>
           </div>
         </div>
         <div className={`navbar-mobile ${open ? 'is-open' : ''}`}>
