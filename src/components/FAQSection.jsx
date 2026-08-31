@@ -7,8 +7,8 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <Reveal as="div" id="faq" className="section two-col faq-layout">
-      <div>
+    <div id="faq" className="section two-col faq-layout theme-light">
+      <Reveal as="div">
         <h2 className="center">Preguntas frecuentes</h2>
         <p className="body-text center">Todo lo que necesitás saber para empezar a invertir en Malbec.</p>
         <div className="contact-card">
@@ -21,8 +21,8 @@ export default function FAQSection() {
           <textarea placeholder="Tu pregunta" rows="3" />
           <button className="btn btn-primary">Enviar</button>
         </div>
-      </div>
-      <div>
+      </Reveal>
+      <Reveal as="div">
         {faqs.map((f, i) => {
           const open = i === openIndex;
           return (
@@ -35,7 +35,7 @@ export default function FAQSection() {
             </div>
           );
         })}
-      </div>
-    </Reveal>
+      </Reveal>
+    </div>
   );
 }

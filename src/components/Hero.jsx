@@ -1,88 +1,119 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { LuArrowRight, LuArrowUpRight, LuShieldCheck, LuCheck } from 'react-icons/lu';
 
-const HERO_SLIDES = [
-  { img: '/assets/proyecto-franquicia.jpg', rubro: 'Franquicia', location: 'Buenos Aires', progress: '70% completado' },
-  { img: '/assets/proyecto-realestate.jpg', rubro: 'Real estate', location: 'CABA', progress: '55% completado' },
-  { img: '/assets/proyecto-agro.jpg', rubro: 'Agroindustria', location: 'Entre Ríos', progress: '40% completado' },
+const AVATAR_SEEDS = [1, 5, 8];
+
+const SLIDES = [
+  { img: '/assets/proyecto-realestate.jpg', tag: 'Real Estate', title: 'Torre Corporativa Palermo', plazo: '24 meses' },
+  { img: '/assets/proyecto-agro.jpg', tag: 'Agroindustria', title: 'Cultivo de Arándanos', plazo: '18 meses' },
+  { img: '/assets/proyecto-franquicia.jpg', tag: 'Franquicias', title: 'Red de Clubes de Pádel', plazo: '30 meses' },
 ];
 
 export default function Hero() {
-  const heroRef = useRef(null);
-  const glowRef = useRef(null);
-  const [slide, setSlide] = useState(0);
+  const [active, setActive] = useState(0);
 
   useEffect(() => {
-    const id = setInterval(() => {
-      setSlide((s) => (s + 1) % HERO_SLIDES.length);
-    }, 4500);
+    const id = setInterval(() => setActive((a) => (a + 1) % SLIDES.length), 4200);
     return () => clearInterval(id);
   }, []);
 
-  function onMouseMove(e) {
-    if (!heroRef.current || !glowRef.current) return;
-    const rect = heroRef.current.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    glowRef.current.style.transform = `translate(${x}px, ${y}px)`;
+  function goTo(id) {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   }
 
-  function onMouseLeave() {}
-
-  const active = HERO_SLIDES[slide];
+  const slide = SLIDES[active];
 
   return (
-    <div ref={heroRef} className="hero-section" onMouseMove={onMouseMove} onMouseLeave={onMouseLeave}>
-      <div className="dot-field dot-field-light" aria-hidden="true" />
-      <div ref={glowRef} className="hero-glow" />
-
-      <div className="hero" data-hero-grid>
-        <div className="hero-copy">
-          <div className="pill">
-            <span className="dot dot-pulse" />
-            Tokenización · Marketplace · Inversión Real
-          </div>
-          <h1>Capital inteligente para proyectos reales.</h1>
-          <p className="lead">Invertí en proyectos productivos (real estate, franquicias, agroindustria) sin tener que ser experto. Evaluación de Malbec, respaldo legal, tickets accesibles y retornos reales.</p>
-          <div className="hero-ctas">
-            <button className="btn btn-primary btn-lg">Conocé los proyectos</button>
-            <button className="btn btn-secondary btn-lg">Cómo funciona</button>
-          </div>
-          <p className="fine-print">Respaldo legal · Proyectos curados · Trazabilidad completa</p>
-        </div>
-
-        <div className="hero-visual">
-          <div className="hero-shot">
-            {HERO_SLIDES.map((s, i) => (
-              <img
-                key={s.img}
-                src={s.img}
-                alt={`Proyecto tokenizado por Malbec Capital · ${s.rubro}`}
-                className={`hero-shot-slide ${i === slide ? 'is-active' : ''}`}
-              />
-            ))}
-            <div className="hero-shot-overlay" />
-            <div className="hero-shot-dots">
-              {HERO_SLIDES.map((s, i) => (
-                <span key={s.img} className={`hero-shot-dot ${i === slide ? 'is-active' : ''}`} />
-              ))}
+    <div className="hero-section theme-light">
+      <div className="hero">
+        <div className="hero-grid">
+          <motion.div
+            className="hero-copy"
+            initial={{ opacity: 0, y: 24, filter: 'blur(8px)' }}
+            animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+            transition={{ duration: 0.7, ease: 'easeOut' }}
+          >
+            <span className="pill"><LuShieldCheck size={13} /> Marketplace de inversión en activos reales</span>
+            <h1>Tu capital, en <span className="accent">activos reales</span>.</h1>
+            <p className="lead">
+              Real estate, franquicias y agroindustria curados por expertos. Trazabilidad completa,
+              respaldo legal y acceso desde <strong>USD 1.000</strong>.
+            </p>
+            <div className="hero-ctas">
+              <button className="btn btn-primary btn-lg" onClick={() => goTo('proyectos')}>
+                Conocé los proyectos <LuArrowRight size={16} />
+              </button>
+              <button className="btn btn-secondary btn-lg" onClick={() => goTo('como-funciona')}>
+                Cómo funciona
+              </button>
             </div>
-          </div>
+            <ul className="hero-checks">
+              <li><span className="hero-check-icon"><LuCheck size={11} strokeWidth={3} /></span>Estructura legal por proyecto</li>
+              <li><span className="hero-check-icon"><LuCheck size={11} strokeWidth={3} /></span>Trazabilidad en tiempo real</li>
+              <li><span className="hero-check-icon"><LuCheck size={11} strokeWidth={3} /></span>Sin gestión de tu parte</li>
+            </ul>
+          </motion.div>
 
-          <div className="float-card float-card-a" data-hero-float>
-            <div className="float-title">Proyecto en ejecución</div>
-            <div className="float-sub">{active.rubro} · {active.location}</div>
-            <div className="float-accent">{active.progress}</div>
-          </div>
+          <motion.div
+            className="hero-visual"
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, ease: 'easeOut', delay: 0.15 }}
+          >
+            <div className="hero-visual-frame">
+              <AnimatePresence mode="sync">
+                <motion.img
+                  key={slide.img}
+                  className="hero-slide-img"
+                  src={slide.img}
+                  alt={slide.title}
+                  initial={{ opacity: 0, scale: 1.06 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 1, ease: 'easeInOut' }}
+                />
+              </AnimatePresence>
+              <div className="hero-slide-scrim" aria-hidden="true" />
+              <span className="hero-slide-tag">{slide.tag}</span>
+              <div className="hero-slide-dots">
+                {SLIDES.map((s, i) => (
+                  <button
+                    key={s.img + i}
+                    className={`hero-slide-dot ${i === active ? 'is-active' : ''}`}
+                    aria-label={`Ver ${s.tag}`}
+                    onClick={() => setActive(i)}
+                  />
+                ))}
+              </div>
+            </div>
 
-          <div className="float-card float-card-b" data-hero-float>
-            <div className="float-sub">Retorno confirmado · USD 1.250</div>
-            <div className="float-accent">En 30 días</div>
-          </div>
+            <div className="hero-badge">
+              <div className="hero-badge-avatars">
+                {AVATAR_SEEDS.map((seed) => (
+                  <img key={seed} className="hero-badge-avatar" src={`/assets/avatars/avatar-${seed}.png`} alt="" />
+                ))}
+              </div>
+              <div>
+                <div className="hero-badge-num">+500</div>
+                <div className="hero-badge-label">inversores activos</div>
+              </div>
+            </div>
 
-          <div className="float-card float-card-c" data-hero-float>
-            <div className="float-title">Portafolio diversificado</div>
-            <div className="float-sub">3 rubros, trazabilidad 100%</div>
-          </div>
+            <div className="hero-project-card liquid-glass">
+              <div className="hero-project-img">
+                <img src={slide.img} alt={slide.title} />
+              </div>
+              <div className="hero-project-body">
+                <span className="hero-project-tag">{slide.tag}</span>
+                <h4>{slide.title}</h4>
+                <div className="hero-project-stat">Desde <strong>USD 1.000</strong> · {slide.plazo}</div>
+              </div>
+              <button className="hero-project-arrow" aria-label="Ver proyecto" onClick={() => goTo('proyectos')}>
+                <LuArrowUpRight size={18} />
+              </button>
+            </div>
+          </motion.div>
         </div>
       </div>
     </div>

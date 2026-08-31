@@ -5,7 +5,7 @@ const LOOP = [...testimonials, ...testimonials];
 
 export default function Testimonio() {
   return (
-    <div className="section-tinted testimonial-section">
+    <div className="section-tinted testimonial-section theme-light">
       <Reveal className="testimonial-header">
         <h2 className="center">Lo que dicen nuestros inversores</h2>
         <p className="body-text center">Ahorristas que ya protegieron su capital en proyectos reales.</p>
@@ -13,7 +13,7 @@ export default function Testimonio() {
       <div className="testimonial-track">
         <div className="testimonial-track-inner">
           {LOOP.map((t, i) => (
-            <div className="testimonial-card" key={`${t.name}-${i}`}>
+            <div className="testimonial-card hover-glass" key={`${t.name}-${i}`}>
               <p className="testimonial-quote">&ldquo;{t.quote}&rdquo;</p>
               <div className="testimonial-author">
                 <img className="avatar" src={`/assets/avatars/avatar-${t.avatarSeed}.png`} alt={t.name} />

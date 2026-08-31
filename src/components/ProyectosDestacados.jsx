@@ -1,17 +1,53 @@
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { LuChevronLeft, LuChevronRight, LuMapPin, LuTrendingUp } from 'react-icons/lu';
 import { proyectosDestacados } from '../data.js';
+import useAutoScroll from '../hooks/useAutoScroll.js';
 
 export default function ProyectosDestacados() {
   const trackRef = useRef(null);
+  const drag = useRef({ active: false, startX: 0, startScroll: 0, moved: false });
+  const [isDragging, setIsDragging] = useState(false);
+
+  useAutoScroll(trackRef, drag, { speed: 0.6 });
 
   function scroll(dir) {
     if (!trackRef.current) return;
     trackRef.current.scrollBy({ left: dir * 360, behavior: 'smooth' });
   }
 
+  function onPointerDown(e) {
+    if (!trackRef.current) return;
+    drag.current = {
+      active: true,
+      startX: e.clientX,
+      startScroll: trackRef.current.scrollLeft,
+      moved: false,
+    };
+    setIsDragging(true);
+    trackRef.current.setPointerCapture?.(e.pointerId);
+  }
+
+  function onPointerMove(e) {
+    if (!drag.current.active || !trackRef.current) return;
+    const dx = e.clientX - drag.current.startX;
+    if (Math.abs(dx) > 4) drag.current.moved = true;
+    trackRef.current.scrollLeft = drag.current.startScroll - dx;
+  }
+
+  function endDrag() {
+    drag.current.active = false;
+    setIsDragging(false);
+  }
+
+  function onCardClick(e) {
+    if (drag.current.moved) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }
+
   return (
-    <section id="proyectos" className="section wide">
+    <section id="proyectos" className="section wide theme-light">
       <div className="proyectos-head">
         <div className="center-col">
           <h2>Proyectos destacados</h2>
@@ -23,11 +59,19 @@ export default function ProyectosDestacados() {
         </div>
       </div>
 
-      <div className="proyectos-track" ref={trackRef}>
+      <div
+        className={`proyectos-track ${isDragging ? 'is-dragging' : ''}`}
+        ref={trackRef}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={endDrag}
+        onPointerLeave={endDrag}
+        onClickCapture={onCardClick}
+      >
         {proyectosDestacados.map((p, i) => (
-          <div className="proyecto-card" key={i}>
+          <div className="proyecto-card liquid-glass" key={i}>
             <div className="proyecto-img">
-              <img src={p.img} alt={p.title} loading="lazy" />
+              <img src={p.img} alt={p.title} loading="lazy" draggable="false" />
               <span className="proyecto-tag">{p.rubro}</span>
             </div>
             <div className="proyecto-body">

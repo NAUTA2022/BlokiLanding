@@ -1,13 +1,13 @@
 export default function Confianza() {
   const aspects = [
-    { title: 'Fideicomisos', desc: 'Cada proyecto está estructurado en un fideicomiso independiente, separando activos y minimizando riesgos.' },
-    { title: 'Regulación CNV', desc: 'Cumplimos con el marco de tokenización y oferta pública de valores definido por la Comisión Nacional de Valores de Argentina.' },
+    { title: 'Activos segregados', desc: 'Cada proyecto separa sus activos de forma independiente, minimizando riesgos cruzados entre inversiones.' },
+    { title: 'Estructura legal clara', desc: 'Cada proyecto cuenta con marco contractual definido y verificable antes de recibir inversión.' },
     { title: 'Trazabilidad completa', desc: 'Seguí en tiempo real dónde está tu dinero, qué hace y cuándo retorna. Transparencia total.' },
     { title: 'Fees claros', desc: 'No hay sorpresas. Sabés de antemano qué cobra Malbec por originación, gestión y colocación.' },
   ];
 
   return (
-    <section id="confianza" className="section section-tinted">
+    <section id="confianza" className="section section-tinted theme-light">
       <div className="center-col">
         <h2>Respaldo Legal y Confianza</h2>
         <p className="lead centered-p">Inversión real significa marcos reales.</p>
@@ -15,7 +15,7 @@ export default function Confianza() {
 
       <div className="trust-grid">
         {aspects.map((aspect, i) => (
-          <div key={i} className="trust-card">
+          <div key={i} className="trust-card hover-glass">
             <div className="trust-check">✓</div>
             <h3>{aspect.title}</h3>
             <p className="body-text">{aspect.desc}</p>

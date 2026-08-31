@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-export default function GlobalDotField() {
+export default function GlobalGridField() {
   useEffect(() => {
     const root = document.documentElement;
     function onMove(e) {
@@ -19,5 +19,5 @@ export default function GlobalDotField() {
     };
   }, []);
 
-  return <div className="dot-field dot-field-global dot-field-light" aria-hidden="true" />;
+  return <div className="grid-field grid-field-global grid-field-light" aria-hidden="true" />;
 }

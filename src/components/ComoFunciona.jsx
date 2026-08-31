@@ -8,7 +8,7 @@ export default function ComoFunciona() {
     {
       num: '02',
       title: 'Revisás el respaldo legal',
-      desc: 'Cada proyecto tiene estructura legal completa: fideicomiso, regulación CNV, términos transparentes y detalles de retornos.',
+      desc: 'Cada proyecto tiene estructura legal completa: contrato claro, términos transparentes y detalles de retornos.',
     },
     {
       num: '03',
@@ -23,7 +23,7 @@ export default function ComoFunciona() {
   ];
 
   return (
-    <section id="como-funciona" className="section">
+    <section id="como-funciona" className="section theme-light">
       <div className="center-col">
         <h2>Cómo funciona</h2>
         <p className="lead centered-p">Un proceso simple, transparente y respaldado legalmente.</p>
@@ -31,7 +31,7 @@ export default function ComoFunciona() {
 
       <div className="flow-grid">
         {steps.map((step, i) => (
-          <div key={i} className="flow-card">
+          <div key={i} className="flow-card hover-glass">
             <div className="flow-num">{step.num}</div>
             <h3>{step.title}</h3>
             <p className="body-text">{step.desc}</p>
